@@ -1,5 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.venv/
+venv/
+
+# Data and outputs are downloaded or regenerated, never committed
 data/
 results/
